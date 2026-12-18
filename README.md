@@ -6,4 +6,4 @@ Ouvrir : https://octostern.github.io/qcm-anatomie/
 
 - Réponses : corrigé proposé dans le document source (vérifié 740/740 contre les pages de correction du PDF). Ce n’est pas un corrigé officiel.
 - Notes « Pièges » : reprises du document source.
-- Pourquoi chaque proposition est vraie ou fausse, et « À retenir » : rédigé par IA à partir de ce corrigé, non officiel. Un ⚠ signale les 59 questions où le corrigé du PDF semble discutable.
+- Corrigé commenté façon QCM Neuro : pourquoi chaque proposition est vraie ou fausse, mots-clés surlignés, erreurs barrées et corrigées, « Nota. » et « À retenir » : rédigé par IA à partir de ce corrigé, non officiel. Un ⚠ signale les 60 questions où le corrigé du PDF semble discutable.
